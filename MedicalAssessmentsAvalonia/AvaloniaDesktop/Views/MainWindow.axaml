@@ -1,0 +1,57 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewModels="clr-namespace:AvaloniaDesktop.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="600" d:DesignHeight="400"
+        x:Class="AvaloniaDesktop.Views.MainWindow"
+        x:DataType="viewModels:MainViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Patient:innen" Height="460" Width="650">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Margin="10,10,10,10" Grid.Row="0" Orientation="Horizontal">
+            <Label Content="" />
+            <CheckBox Margin="5" Content="Nur Patient:innen ohne Namen" />
+            <Button Content="Filter" Width="60" Margin="10,0,0,0" />
+        </StackPanel>
+
+
+        <DataGrid Grid.Row="1" Margin="10"
+                  AutoGenerateColumns="False">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="SV-Nummer"></DataGridTextColumn>
+                <DataGridTextColumn Header="Vorname"></DataGridTextColumn>
+                <DataGridTextColumn Header="Nachname"></DataGridTextColumn>
+                <DataGridTextColumn Header="Anzahl Untersuchungen"></DataGridTextColumn>
+                <DataGridTextColumn Header="Letzte Untersuchung"></DataGridTextColumn>
+            </DataGrid.Columns>
+
+        </DataGrid>
+        <UniformGrid Grid.Row="2" Columns="2" Margin="10,10,10,10">
+
+            <Label Content="Vorname:" Width="200" />
+            <TextBox Margin="5" />
+
+            <Label Content="Nachname:" Width="200" />
+            <TextBox Margin="5" />
+
+        </UniformGrid>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="5">
+            <Button Content="Untersuchungsdetails" Margin="5" Padding="5" />
+            <Button Content="Ändern" Margin="5" Padding="5" />
+            <Button Content="Import" Margin="5" Padding="5" />
+        </StackPanel>
+
+
+    </Grid>
+</Window>

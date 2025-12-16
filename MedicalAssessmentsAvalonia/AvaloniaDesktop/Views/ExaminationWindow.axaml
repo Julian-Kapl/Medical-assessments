@@ -1,0 +1,60 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:userControls="clr-namespace:AvaloniaDesktop.UserControls"
+        mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="500"
+        x:Class="AvaloniaDesktop.Views.ExaminationWindow"
+        Title="Untersuchungsdetails" Width="900" Height="500">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0">
+
+            <StackPanel Margin="10,10,10,10">
+                <TextBlock FontSize="24">Patient:in</TextBlock>
+                <UniformGrid Columns="2">
+                    <Label FontWeight="Bold" Content="SV-Nummer:" />
+                    <Label />
+
+                    <Label FontWeight="Bold" Content="Vorname:" />
+                    <Label />
+
+                    <Label FontWeight="Bold" Content="Nachname:" />
+                    <Label />
+                </UniformGrid>
+            </StackPanel>
+            <StackPanel Margin="10,10,10,10">
+
+                <TextBlock FontSize="24">Untersuchungen</TextBlock>
+                <DataGrid AutoGenerateColumns="False">
+
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Datum"></DataGridTextColumn>
+                        <DataGridTextColumn Header="Datenströme"></DataGridTextColumn>
+                        <DataGridTextColumn Header="Befunddatum"></DataGridTextColumn>
+                        <DataGridTextColumn Header="Befund"></DataGridTextColumn>
+                        <DataGridTextColumn Header="Letzte Untersuchung"></DataGridTextColumn>
+                    </DataGrid.Columns>
+
+                </DataGrid>
+            </StackPanel>
+        </StackPanel>
+
+        <userControls:ExaminationPreviewControl
+            Grid.Row="2" Margin="10,0,10,10" BorderThickness="1" BorderBrush="Black">
+        </userControls:ExaminationPreviewControl>
+
+        <UniformGrid Grid.Row="3" Columns="4" Margin="5">
+            <Button Content="Close" Margin="5" />
+        </UniformGrid>
+    </Grid>
+
+
+</Window>

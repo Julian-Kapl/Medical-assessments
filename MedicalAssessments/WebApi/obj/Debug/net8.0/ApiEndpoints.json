@@ -1,0 +1,55 @@
+[
+  {
+    "ContainingType": "MedicalAssessmentsWebApi.Controllers.ExaminationsController",
+    "Method": "GetExaminationsAsync",
+    "RelativePath": "api/Examinations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "withoutFindingsOnly",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicalAssessmentsWebApi.Controllers.ExaminationsController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Examinations/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicalAssessmentsWebApi.Controllers.ExaminationsController",
+    "Method": "UpdateExaminationAsync",
+    "RelativePath": "api/Examinations/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updateExaminationDto",
+        "Type": "MedicalAssessmentsWebApi.Controllers.ExaminationsController\u002BUpdateExaminationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

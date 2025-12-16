@@ -1,0 +1,35 @@
+<div class="container mt-3">
+
+  <h1>Untersuchungen</h1>
+
+  <div class="form-check">
+    <input [(ngModel)]="withoutFindingsOnly" (change)="loadData()" type="checkbox" id="showAllFilter" class="form-check-input">
+    <label for="showAllFilter" class="form-check-label">Alle anzeigen</label>
+  </div>
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Untersuchungsdatum</th>
+        <th scope="col">SV-Nummer</th>
+        <th scope="col">Vorname</th>
+        <th scope="col">Nachname</th>
+        <th scope="col">Befunddatum</th>
+        <th scope="col"></th>
+      </tr>
+    </thead>
+    <tbody>
+    @for (examination of examinations; track $index) {
+      <tr>
+        <td>{{examination.examinationDate}}</td>
+        <td>{{examination.ssid}}</td>
+        <td>{{examination.firstName}}</td>
+        <td>{{examination.lastName}}</td>
+        <td>{{examination.findingsDate}}</td>
+        <td (click)="loadExamination(examination.id)" *ngIf="examination.findingsDate === null"><button>Befund erfassen</button></td>
+        <td (click)="loadExamination(examination.id)" *ngIf="examination.findingsDate !== null"><button>Befund aendern</button></td>
+      </tr>
+    }
+    </tbody>
+  </table>
+</div>

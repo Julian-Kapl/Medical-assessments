@@ -1,0 +1,404 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\WpfDesktopApp\\WpfDesktopApp.csproj": {}
+  },
+  "projects": {
+    "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj",
+        "projectName": "Base",
+        "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj",
+        "packagesPath": "C:\\Users\\kaplj\\.nuget\\packages\\",
+        "outputPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kaplj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "false",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Relational": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.FileExtensions": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj",
+        "projectName": "Core",
+        "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj",
+        "packagesPath": "C:\\Users\\kaplj\\.nuget\\packages\\",
+        "outputPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kaplj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj": {
+                "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "false",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\MVVMBase\\MVVMBase.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\MVVMBase\\MVVMBase.csproj",
+        "projectName": "MVVMBase",
+        "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\MVVMBase\\MVVMBase.csproj",
+        "packagesPath": "C:\\Users\\kaplj\\.nuget\\packages\\",
+        "outputPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\MVVMBase\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kaplj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "false",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Persistence\\Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Persistence\\Persistence.csproj",
+        "projectName": "Persistence",
+        "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Persistence\\Persistence.csproj",
+        "packagesPath": "C:\\Users\\kaplj\\.nuget\\packages\\",
+        "outputPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Persistence\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kaplj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj": {
+                "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Base\\Base.csproj"
+              },
+              "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj": {
+                "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "false",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\WpfDesktopApp\\WpfDesktopApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\WpfDesktopApp\\WpfDesktopApp.csproj",
+        "projectName": "WpfDesktopApp",
+        "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\WpfDesktopApp\\WpfDesktopApp.csproj",
+        "packagesPath": "C:\\Users\\kaplj\\.nuget\\packages\\",
+        "outputPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\WpfDesktopApp\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kaplj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj": {
+                "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Core\\Core.csproj"
+              },
+              "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\MVVMBase\\MVVMBase.csproj": {
+                "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\MVVMBase\\MVVMBase.csproj"
+              },
+              "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Persistence\\Persistence.csproj": {
+                "projectPath": "C:\\5Klasse\\CSHARP\\13-medical-assessments-Julian-Kapl\\MedicalAssessments\\Persistence\\Persistence.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "false",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

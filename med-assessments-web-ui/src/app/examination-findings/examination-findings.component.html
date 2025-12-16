@@ -1,0 +1,36 @@
+<div class="container mt-3">
+  <div *ngIf="loading" class="spinner-border" role="status">
+    <span class="sr-only"></span>
+  </div>
+  <div *ngIf="!loading && examination">
+    <div class="row">
+      <h3>Patient:in {{examination.ssid}} </h3>
+      <h6>Untersuchungsdatum: {{examination.examinationDate}}</h6>
+    </div>
+    
+    <div *ngFor="let ds of examination.dataStreams; let i = index" class="mb-3">
+      <app-examination-data-stream [stream]="ds"></app-examination-data-stream>
+    </div>
+  
+      <div class="row">
+        <h2>Befund</h2>
+        <form (ngSubmit)="save()" #f="ngForm">
+          <div class="mb-3">
+            <textarea [(ngModel)]="findings" class="form-control" id="medicalFindings" name="medicalFindings" required
+              placeholder="Befund eingeben"></textarea>
+          </div>
+          <div class="mb-3">
+            <label for="options" class="form-label">Erfasst von (doctorId)</label>
+            <select class="form-select" id="doctorOptions" name="doctorId" [(ngModel)]="examination.doctorId" required>
+              <option *ngFor="let d of [].constructor(100); let idx = index" [value]="idx+1">
+                Arzt {{ idx+1 }}
+              </option>
+            </select>
+    
+          </div>
+          <button type="submit" class="btn btn-primary" [disabled]="f.invalid">Speichern</button>
+        </form>
+      </div>
+  </div>
+  
+</div>
